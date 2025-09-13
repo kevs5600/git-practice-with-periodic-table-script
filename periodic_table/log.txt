@@ -1,0 +1,71 @@
+commit c10e1eb2176231c342400cd8d597fb01c6d66d3a
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 22:19:53 2025 -0400
+
+    fix: output message typos fix
+
+commit b18657577f06f1345509a4c97020c7c5e3357d1e
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 22:16:53 2025 -0400
+
+    feat: add message if element is non-existent
+
+commit 4695a5d67f6d41752e8b9061c556d22666d83114
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 22:10:44 2025 -0400
+
+    feat: add element info output
+
+commit 43f4a6a439d399aba20458d79751970d9fbb310c
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 21:49:33 2025 -0400
+
+    fix: let input be capitilize or minus
+
+commit 8fdccb87e880ee4e35a0c495f1b315acd173e951
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 21:33:13 2025 -0400
+
+    feat: add output when element foud
+
+commit ce30d8eeaee1324982caa947b75a875708b8e86a
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 10:22:42 2025 -0400
+
+    feat: add test to input if integer or varchar
+
+commit 66ab074ac4533bb172e1f1a0fd23dda63149ca14
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Fri Sep 12 10:12:22 2025 -0400
+
+    fix: PSQL reference
+
+commit 600d8647e56804173a5a3dc2e4d4b93290d41837
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Thu Sep 11 23:48:12 2025 -0400
+
+    fix: initial element input mode
+
+commit c720cfe1fba72970d07d2ebf484dd7a7d4f186b6
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Thu Sep 11 23:41:58 2025 -0400
+
+    feat: add read input function
+
+commit d2882f2211cc4eeec161f599a3968d243c84b4ae
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Thu Sep 11 23:37:10 2025 -0400
+
+    fix: add psql reference
+
+commit ecc33ab633c36c91fe34e12fcf356f530c662df7
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Thu Sep 11 23:34:19 2025 -0400
+
+    feat: add a message to ask for input
+
+commit 68fa9ce5983f9702860d0a7bb1ebe733200eb473
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Thu Sep 11 23:31:20 2025 -0400
+
+    Initial commit
